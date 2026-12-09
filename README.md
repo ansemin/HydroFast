@@ -133,7 +133,7 @@
 ## 🚀 Quick Start
 
 ### Prerequisites
-- **Python 3.8+** with pip
+- **Python 3.11+** with pip
 - **Node.js 16+** with npm
 - **Git** for repository cloning
 

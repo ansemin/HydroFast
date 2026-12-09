@@ -4,7 +4,7 @@ djangorestframework==3.15.0
 django-cors-headers==4.3.1
 
 # Image processing
-Pillow==10.3.0
+Pillow==13.0.0
 scikit-image>=0.18.0
 
 # ZoeDepth and AI Processing Dependencies
