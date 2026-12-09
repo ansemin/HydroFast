@@ -134,7 +134,7 @@
 
 ### Prerequisites
 - **Python 3.11+** with pip
-- **Node.js 16+** with npm
+- **Node.js 22+** with npm
 - **Git** for repository cloning
 
 ### Installation & Setup

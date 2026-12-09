@@ -50,6 +50,13 @@
     },
     "@expo/plist": {
       "@xmldom/xmldom": "0.8.15"
+    },
+    "tar": "8.1.5",
+    "query-string": {
+      "decode-uri-component": "0.5.1"
     }
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
